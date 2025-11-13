@@ -1,0 +1,27 @@
+body{background:#050507;color:#f5f3f0;font-family:system-ui;margin:0}
+.site-header{position:sticky;top:0;padding:14px;background:#050507ee;display:flex;justify-content:center}
+.site-header-inner{max-width:1120px;width:100%;display:flex;justify-content:space-between;align-items:center;padding:0 20px}
+.brand{text-transform:uppercase;letter-spacing:.12em;font-weight:600}
+main{max-width:1120px;margin:auto;padding:20px}
+section{padding:80px 0;border-bottom:1px solid #1b1d22}
+.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.hero-title{font-size:64px;line-height:1;text-transform:uppercase}
+.hero-card-stack{position:relative;width:100%;height:380px}
+.hero-card{position:absolute;width:300px;background:#12131a;border-radius:18px;padding:18px;border:1px solid rgba(255,255,255,.12);color:#f5f3f0;box-shadow:0 18px 40px rgba(0,0,0,.6)}
+.hero-card:nth-child(1){transform:rotate(-6deg) translate(-24px,-20px)}
+.hero-card:nth-child(2){transform:rotate(4deg) translate(36px,22px);opacity:.9}
+.btn-primary{padding:10px 16px;background:#ff1e6e;border-radius:999px;text-decoration:none;color:#050507}
+.btn-ghost{padding:10px 16px;border-radius:999px;border:1px solid #fff;text-decoration:none;color:#f5f3f0}
+.cases-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:20px}
+.case-card{padding:14px;background:#0b0c10;border:1px solid rgba(255,255,255,.06);border-radius:18px}
+.case-thumb{height:160px;border-radius:12px;background:#333}
+.process-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:20px}
+.fragments-strip{display:flex;gap:16px;overflow-x:auto}
+.fragment-card{min-width:180px;border:1px dashed rgba(255,255,255,.28);padding:12px;border-radius:14px}
+.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.about-card{padding:18px;border:1px solid rgba(255,255,255,.14);border-radius:18px;background:#12131a}
+.about-avatar{width:60px;height:60px;border-radius:18px;background:#333;margin-bottom:12px}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.contact-form{border:1px solid rgba(255,255,255,.14);padding:18px;border-radius:18px;background:#0b0c10;display:grid;gap:10px}
+.contact-input,.contact-textarea{width:100%;padding:8px;border-radius:6px;border:1px solid #333;background:#000;color:#f5f3f0}
+.footer-inner{display:grid;grid-template-columns:1fr 1fr 1fr;gap:20px;padding:40px 0}
